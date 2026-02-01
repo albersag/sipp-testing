@@ -1,0 +1,11 @@
+SEQUENTIAL
+200;172.26.130.131;[authentication username=200 password=ext200];2000;5060;
+201;172.26.130.131;[authentication username=201 password=ext201];2000;5060;
+202;172.26.130.131;[authentication username=202 password=ext202];2000;5060;
+203;172.26.130.131;[authentication username=203 password=ext203];2000;5060;
+204;172.26.130.131;[authentication username=204 password=ext204];2000;5060;
+205;172.26.130.131;[authentication username=205 password=ext205];2000;5060;
+206;172.26.130.131;[authentication username=206 password=ext206];2000;5060;
+207;172.26.130.131;[authentication username=207 password=ext207];2000;5060;
+208;172.26.130.131;[authentication username=208 password=ext208];2000;5060;
+209;172.26.130.131;[authentication username=209 password=ext209];2000;5060;

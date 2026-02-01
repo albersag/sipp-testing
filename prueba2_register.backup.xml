@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="iso-8859-2" ?>
+<!DOCTYPE scenario SYSTEM "sipp.dtd">
+
+<scenario name="UAC REGISTER">
+
+<!--  Use with CSV file struct like: 32;192.168.1.211;[authentication username=32 password=32];21;
+      (user part of uri, server address, auth tag, call target)
+-->
+
+  <send retrans="500">
+    <![CDATA[
+
+      REGISTER sip:[remote_ip]:8003 SIP/2.0
+      Via: SIP/2.0/[transport] [local_ip]:[field4];branch=[branch]
+      From: <sip:[field0]@[field1]:8003>;tag=[call_number]
+      To: <sip:[field0]@[field1]:8003>
+      Call-ID: [call_id]
+      CSeq: [cseq] REGISTER
+      Contact: sip:[field0]@[local_ip]:[field4]
+      Max-Forwards: 100
+      Expires: 120
+      User-Agent: SIPp/Win32
+      Content-Length: 0
+
+    ]]>
+  </send>
+
+  <!-- asterisk -->
+  <recv response="100" optional="true">
+  </recv>
+
+  <recv response="401" auth="true">
+  </recv>
+
+  <send retrans="500">
+    <![CDATA[
+
+      REGISTER sip:[remote_ip]:8003 SIP/2.0
+      Via: SIP/2.0/[transport] [local_ip]:[field4];branch=[branch]
+      From: <sip:[field0]@[field1]:8003>;tag=[call_number]
+      To: <sip:[field0]@[field1]:8003>
+      Call-ID: [call_id]
+      CSeq: [cseq] REGISTER
+      Contact: sip:[field0]@[local_ip]:[field4]   
+      [field2]
+      Max-Forwards: 100
+      Expires: 120
+      User-Agent: SIPp/Win32
+      Content-Length: 0
+
+    ]]>
+  </send>
+
+  <!-- asterisk -->
+  <recv response="100" optional="true">
+  </recv>
+
+  <recv response="200">
+  </recv>  
+
+  <pause milliseconds="175000"/>  
+
+  <!-- definition of the response time repartition table (unit is ms)   -->
+  <ResponseTimeRepartition value="10, 20, 30, 40, 50, 100, 150, 200"/>
+
+  <!-- definition of the call length repartition table (unit is ms)     -->
+  <CallLengthRepartition value="10, 50, 100, 500, 1000, 5000, 10000"/>
+
+</scenario>
+

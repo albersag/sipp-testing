@@ -1,0 +1,4 @@
+SEQUENTIAL
+123;172.26.130.131;[authentication username=123 password=ext123];3000;
+155;172.26.130.131;[authentication username=155 password=ext155];3000;
+187;172.26.130.131;[authentication username=187 password=ext187];3000;

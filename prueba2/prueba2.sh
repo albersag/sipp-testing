@@ -1,0 +1,34 @@
+#!/bin/bash
+
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_200.xml  -inf prueba2_200.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_201.xml  -inf prueba2_201.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_202.xml  -inf prueba2_202.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_203.xml  -inf prueba2_203.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_204.xml  -inf prueba2_204.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_205.xml  -inf prueba2_205.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_206.xml  -inf prueba2_206.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_207.xml  -inf prueba2_207.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_208.xml  -inf prueba2_208.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_209.xml  -inf prueba2_209.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_210.xml  -inf prueba2_210.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_211.xml  -inf prueba2_212.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_212.xml  -inf prueba2_212.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_213.xml  -inf prueba2_213.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_214.xml  -inf prueba2_214.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_215.xml  -inf prueba2_215.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_216.xml  -inf prueba2_216.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_217.xml  -inf prueba2_217.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_218.xml  -inf prueba2_218.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_219.xml  -inf prueba2_219.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_220.xml  -inf prueba2_220.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_221.xml  -inf prueba2_211.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_222.xml  -inf prueba2_222.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_223.xml  -inf prueba2_223.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_224.xml  -inf prueba2_224.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_225.xml  -inf prueba2_225.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_226.xml  -inf prueba2_226.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_227.xml  -inf prueba2_227.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_228.xml  -inf prueba2_228.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_229.xml  -inf prueba2_229.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_230.xml  -inf prueba2_230.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf prueba2_231.xml  -inf prueba2_231.csv -m 1 -l 1 -r 1 -rp 1 -bg

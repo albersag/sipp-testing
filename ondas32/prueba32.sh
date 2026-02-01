@@ -1,0 +1,34 @@
+#!/bin/bash
+
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_200.xml  -inf emisora_200.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_201.xml  -inf emisora_201.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_202.xml  -inf emisora_202.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_203.xml  -inf emisora_203.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_204.xml  -inf emisora_204.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_205.xml  -inf emisora_205.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_206.xml  -inf emisora_206.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_207.xml  -inf emisora_207.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_208.xml  -inf emisora_208.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_209.xml  -inf emisora_209.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_210.xml  -inf emisora_210.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_211.xml  -inf emisora_211.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_212.xml  -inf emisora_212.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_213.xml  -inf emisora_213.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_214.xml  -inf emisora_214.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_215.xml  -inf emisora_215.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_216.xml  -inf emisora_216.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_217.xml  -inf emisora_217.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_218.xml  -inf emisora_218.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_219.xml  -inf emisora_219.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_220.xml  -inf emisora_220.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_221.xml  -inf emisora_221.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_222.xml  -inf emisora_222.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_223.xml  -inf emisora_223.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_224.xml  -inf emisora_224.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_225.xml  -inf emisora_225.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_226.xml  -inf emisora_226.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_227.xml  -inf emisora_227.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_228.xml  -inf emisora_228.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_229.xml  -inf emisora_229.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_230.xml  -inf emisora_230.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf emisora_231.xml  -inf emisora_231.csv -m 1 -l 1 -r 1 -rp 1 -bg

@@ -1,0 +1,34 @@
+#!/bin/bash
+
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_100.xml -inf operador_100.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_101.xml -inf operador_101.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_102.xml -inf operador_102.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_103.xml -inf operador_103.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_104.xml -inf operador_104.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_105.xml -inf operador_105.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_106.xml -inf operador_106.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_107.xml -inf operador_107.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_108.xml -inf operador_108.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_109.xml -inf operador_109.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_110.xml -inf operador_110.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_111.xml -inf operador_111.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_112.xml -inf operador_112.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_113.xml -inf operador_113.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_114.xml -inf operador_114.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_115.xml -inf operador_115.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_116.xml -inf operador_116.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_117.xml -inf operador_117.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_118.xml -inf operador_118.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_119.xml -inf operador_119.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_120.xml -inf operador_120.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_121.xml -inf operador_121.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_122.xml -inf operador_122.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_123.xml -inf operador_123.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_124.xml -inf operador_124.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_125.xml -inf operador_125.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_126.xml -inf operador_126.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_127.xml -inf operador_127.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_128.xml -inf operador_128.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_129.xml -inf operador_129.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_130.xml -inf operador_130.csv -m 1 -l 1 -r 1 -rp 1 -bg
+/usr/local/bin/sipp 172.26.130.131:8003 -sf operador_131.xml -inf operador_131.csv -m 1 -l 1 -r 1 -rp 1 -bg
